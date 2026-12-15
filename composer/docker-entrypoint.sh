@@ -101,10 +101,8 @@ if [ ! -z "$XAUTH_KEY" ]; then
 fi
 
 # create directory in home directory 
-mkdir -p ~/.store ~/Desktop &
-# create ~/.config
 mkdir -p ~/.config
-mkdir -p ~/.config/nautilus &
+mkdir -p ~/.store ~/Desktop ~/.config/nautilus &
 
 # Define file name for plasma kde5 
 files=(
