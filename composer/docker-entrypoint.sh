@@ -178,6 +178,30 @@ fi
 #       	chmod -R 700 ~/.gconf/apps
 # fi
 
+# for konsole
+# create ~/.local/share/konsole if not exists
+# create ~/.local/share/konsole/Default.profile
+# create ~/.config/konsolerc
+if [ ! -d ~/.local/share/konsole ]; then
+	mkdir -p ~/.local/share/konsole
+
+	cat <<- 'EOF' > ~/.local/share/konsole/Default.profile
+		[General]
+		Command=/bin/bash
+		Name=Default
+	EOF
+
+	cat <<- 'EOF' > ~/.config/konsolerc
+		[Desktop Entry]
+		DefaultProfile=Default.profile
+	EOF
+
+fi
+
+
+
+
+
 THEME_DIR=/usr/share/themes/Windows-10
 if [ ! -d ~/.config/gtk-4.0 ]; then
   mkdir -p ~/.config/gtk-4.0
