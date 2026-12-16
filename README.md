@@ -20,7 +20,7 @@ cd oc.user
 Run the make command to build 
 
 ```bash
-TAG=5.0 make
+TAG=5.0.wayland make
 ```
 
 ## To get more informations
