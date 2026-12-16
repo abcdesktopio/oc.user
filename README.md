@@ -11,9 +11,8 @@ abcdesktop.io user container based on ubuntu
 ## Clone the repository
 
 ```bash
-git clone https://github.com/abcdesktopio/oc.user.git
+git clone -b 5.0.wayland https://github.com/abcdesktopio/oc.user.git
 cd oc.user
-git submodule update --init --recursive --remote
 ```
 
 ## Build the complete desktop container image
